@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Langkah Berdaya Indonesia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== INTRO OVERLAY ===== -->
+  <div id="intro" class="intro">
+    <div class="intro-stage" id="introStage">
+
+      <!-- Full logo lockup: logomark LEFT, logotype RIGHT -->
+      <div class="intro-logo-lockup" id="introLockup">
+
+        <!-- Logomark -->
+        <div class="intro-logomark" id="introLogomark">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="68" cy="18" r="12" fill="#D20212"/>
+            <path d="M55 34 C34 38 24 58 32 72 L46 64 C39 54 44 42 54 40 L72 38 C84 36 90 26 86 14 L72 20 C76 28 70 34 62 34 Z" fill="#D20212"/>
+            <path d="M32 72 C26 84 28 98 38 102 L48 88 C42 86 40 80 42 72 Z" fill="#D20212"/>
+            <path d="M46 64 L60 72 L68 94 L80 90 L72 66 L58 58 Z" fill="#D20212"/>
+          </svg>
+        </div>
+
+        <!-- Logotype: slides out to the right FROM the logomark -->
+        <div class="intro-logotype" id="introLogotype">
+          <div class="intro-word-clip">
+            <span class="intro-word intro-w1">Langkah</span>
+          </div>
+          <div class="intro-word-clip">
+            <span class="intro-word intro-w2">Berdaya</span>
+          </div>
+          <div class="intro-word-clip">
+            <span class="intro-word intro-w3">Indonesia</span>
+          </div>
+        </div>
+
+      </div><!-- /lockup -->
+
+      <!-- Language picker — sits below the lockup -->
+      <div class="intro-lang" id="introLang">
+        <p class="intro-lang-label">Pilih Bahasa / Choose Language</p>
+        <div class="intro-lang-btns">
+          <button class="lang-btn" data-lang="id" onclick="selectLang(this)">Indonesia</button>
+          <button class="lang-btn" data-lang="en" onclick="selectLang(this)">English</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- /INTRO -->
+
+
+  <!-- ===== MAIN SITE ===== -->
+  <div id="site" class="site hidden">
+
+    <!-- NAV -->
+    <nav id="navbar" class="navbar">
+      <a href="#beranda" class="nav-logo">
+        <div class="nav-logomark" id="navLogomark">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="68" cy="18" r="12" fill="#D20212"/>
+            <path d="M55 34 C34 38 24 58 32 72 L46 64 C39 54 44 42 54 40 L72 38 C84 36 90 26 86 14 L72 20 C76 28 70 34 62 34 Z" fill="#D20212"/>
+            <path d="M32 72 C26 84 28 98 38 102 L48 88 C42 86 40 80 42 72 Z" fill="#D20212"/>
+            <path d="M46 64 L60 72 L68 94 L80 90 L72 66 L58 58 Z" fill="#D20212"/>
+          </svg>
+        </div>
+        <div class="nav-brand">
+          <span class="nav-brand-main">Langkah Berdaya</span>
+          <span class="nav-brand-sub">Indonesia</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tentang" data-i18n="nav.tentang">Tentang</a></li>
+        <li><a href="#program" data-i18n="nav.program">Program</a></li>
+        <li><a href="#dampak" data-i18n="nav.dampak">Dampak</a></li>
+        <li><a href="#kontak" data-i18n="nav.kontak">Kontak</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" onclick="toggleLang()">
+            <span id="langLabel">EN</span>
+          </button>
+        </li>
+        <li><a href="#donasi" class="nav-cta" data-i18n="nav.donasi">Donasi</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="hero-tag" data-i18n="hero.tag">NGO Pemberdayaan Masyarakat</div>
+        <h1 class="hero-title">
+          <span data-i18n="hero.h1a">Melangkah Maju</span><br/>
+          <em data-i18n="hero.h1b">Bersama,</em><br/>
+          <span data-i18n="hero.h1c">Tumbuh Berdaya</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero.desc">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus, vel tincidunt ante laoreet. Sed vitae turpis vel orci placerat sodales a in nulla.
+        </p>
+        <div class="hero-actions">
+          <a href="#program" class="btn-primary" data-i18n="hero.cta1">Lihat Program</a>
+          <a href="#tentang" class="btn-outline" data-i18n="hero.cta2">Tentang Kami →</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">12<span class="stat-accent">K+</span></span>
+          <span class="stat-label" data-i18n="stat.1">Penerima Manfaat</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">48<span class="stat-accent">+</span></span>
+          <span class="stat-label" data-i18n="stat.2">Kota Terjangkau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">6<span class="stat-accent">th</span></span>
+          <span class="stat-label" data-i18n="stat.3">Tahun Beroperasi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-track" id="marqueeTrack">
+        <span data-i18n="marquee.1">Pemberdayaan Masyarakat</span>
+        <span data-i18n="marquee.2">Pendidikan Inklusif</span>
+        <span data-i18n="marquee.3">Kemandirian Ekonomi</span>
+        <span data-i18n="marquee.4">Keadilan Sosial</span>
+        <span data-i18n="marquee.5">Perubahan Nyata</span>
+        <span>Langkah Berdaya Indonesia</span>
+        <span data-i18n="marquee.1">Pemberdayaan Masyarakat</span>
+        <span data-i18n="marquee.2">Pendidikan Inklusif</span>
+        <span data-i18n="marquee.3">Kemandirian Ekonomi</span>
+        <span data-i18n="marquee.4">Keadilan Sosial</span>
+        <span data-i18n="marquee.5">Perubahan Nyata</span>
+        <span>Langkah Berdaya Indonesia</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section-pad" id="tentang">
+      <div class="container">
+        <span class="section-tag" data-i18n="about.tag">Tentang Kami</span>
+        <h2 class="section-title" data-i18n="about.title">Gerakan Pemberdayaan<br/>yang Berkelanjutan</h2>
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-card-main">
+              <p class="about-quote">
+                "<span data-i18n="about.quote">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus vel tincidunt.</span>"
+              </p>
+              <p class="about-quote-attr" data-i18n="about.quoteAttr">— Visi Langkah Berdaya Indonesia</p>
+            </div>
+            <div class="about-badge">
+              <strong>2019</strong>
+              <span data-i18n="about.founded">Didirikan</span>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <p data-i18n="about.p1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus, vel tincidunt ante laoreet. Sed vitae turpis vel orci placerat sodales.</p>
+            <p data-i18n="about.p2">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Donec ac urna eu ligula viverra fringilla in vitae magna.</p>
+            <div class="about-pillars">
+              <div class="pillar">
+                <div class="pillar-title" data-i18n="pillar.1.title">Edukasi</div>
+                <div class="pillar-desc" data-i18n="pillar.1.desc">Lorem ipsum dolor sit amet consectetur.</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-title" data-i18n="pillar.2.title">Ekonomi</div>
+                <div class="pillar-desc" data-i18n="pillar.2.desc">Quisque vehicula libero id nunc faucibus.</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-title" data-i18n="pillar.3.title">Advokasi</div>
+                <div class="pillar-desc" data-i18n="pillar.3.desc">Vel tincidunt ante laoreet sed vitae.</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-title" data-i18n="pillar.4.title">Komunitas</div>
+                <div class="pillar-desc" data-i18n="pillar.4.desc">Turpis vel orci placerat sodales nulla.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs section-pad" id="program">
+      <div class="container">
+        <div class="programs-header">
+          <div>
+            <span class="section-tag" data-i18n="prog.tag">Program Kami</span>
+            <h2 class="section-title" data-i18n="prog.title">Apa yang<br/>Kami Kerjakan</h2>
+          </div>
+          <a href="#kontak" class="btn-primary" data-i18n="prog.cta">Lihat Semua</a>
+        </div>
+        <div class="programs-grid">
+          <div class="program-card card-featured reveal">
+            <div class="program-img red-bg">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="18" r="10" fill="rgba(255,255,255,0.25)"/>
+                <path d="M20 42 C20 30 60 30 60 42 L60 62 C60 66 56 70 52 70 L28 70 C24 70 20 66 20 62 Z" fill="rgba(255,255,255,0.15)"/>
+                <path d="M30 55 L50 55 M35 62 L45 62" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="program-body">
+              <div class="program-cat" data-i18n="prog.feat">Unggulan</div>
+              <div class="program-title" data-i18n="prog.1.title">Lorem Ipsum Dolor Sit Amet</div>
+              <p class="program-desc" data-i18n="prog.1.desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus, vel tincidunt ante laoreet et netus.</p>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-img navy-bg">
+              <svg width="60" height="60" viewBox="0 0 64 64" fill="none">
+                <rect x="8" y="28" width="48" height="28" rx="4" fill="rgba(255,255,255,0.1)"/>
+                <path d="M20 28 L32 10 L44 28" stroke="rgba(210,2,18,0.8)" stroke-width="3"/>
+                <rect x="24" y="40" width="16" height="16" rx="2" fill="rgba(255,255,255,0.2)"/>
+              </svg>
+            </div>
+            <div class="program-body">
+              <div class="program-cat" data-i18n="prog.eco">Ekonomi</div>
+              <div class="program-title" data-i18n="prog.2.title">Consectetur Adipiscing UMKM</div>
+              <p class="program-desc" data-i18n="prog.2.desc">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-img dark-bg">
+              <svg width="60" height="60" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="20" stroke="rgba(210,2,18,0.6)" stroke-width="3" fill="none"/>
+                <path d="M22 32 L28 38 L42 24" stroke="rgba(255,255,255,0.7)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="program-body">
+              <div class="program-cat" data-i18n="prog.adv">Advokasi</div>
+              <div class="program-title" data-i18n="prog.3.title">Vehicula Libero Faucibus</div>
+              <p class="program-desc" data-i18n="prog.3.desc">Donec ac urna eu ligula viverra fringilla in vitae magna sed porttitor neque commodo.</p>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-img warm-bg">
+              <svg width="60" height="60" viewBox="0 0 64 64" fill="none">
+                <path d="M32 12 C24 12 18 18 18 26 C18 36 32 50 32 50 C32 50 46 36 46 26 C46 18 40 12 32 12 Z" fill="rgba(210,2,18,0.35)"/>
+                <circle cx="32" cy="26" r="6" fill="rgba(255,255,255,0.35)"/>
+              </svg>
+            </div>
+            <div class="program-body">
+              <div class="program-cat" data-i18n="prog.com">Komunitas</div>
+              <div class="program-title" data-i18n="prog.4.title">Tincidunt Ante Laoreet</div>
+              <p class="program-desc" data-i18n="prog.4.desc">Sed vitae turpis vel orci placerat sodales consequat fringilla magna in nulla condimentum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section class="impact section-pad" id="dampak">
+      <div class="container">
+        <div class="impact-header">
+          <div>
+            <span class="section-tag impact-tag" data-i18n="impact.tag">Dampak Nyata</span>
+            <h2 class="section-title white-title" data-i18n="impact.title">Angka yang<br/>Berbicara</h2>
+          </div>
+          <p class="impact-desc" data-i18n="impact.desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus vel tincidunt ante laoreet.</p>
+        </div>
+        <div class="impact-grid">
+          <div class="impact-item reveal">
+            <div class="impact-num">12<span>K+</span></div>
+            <div class="impact-label" data-i18n="impact.1">Lorem ipsum dolor penerima manfaat seluruh Indonesia</div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="impact-num">48<span>+</span></div>
+            <div class="impact-label" data-i18n="impact.2">Kota dan kabupaten consectetur adipiscing</div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="impact-num">320<span>+</span></div>
+            <div class="impact-label" data-i18n="impact.3">UMKM lorem ipsum berhasil didampingi</div>
+          </div>
+          <div class="impact-item reveal">
+            <div class="impact-num">89<span>%</span></div>
+            <div class="impact-label" data-i18n="impact.4">Tingkat keberhasilan dolor sit amet program</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section-pad" id="donasi">
+      <div class="cta-content container">
+        <h2 class="cta-title" data-i18n="cta.title">Lorem Ipsum<br/>Dolor Sit Amet</h2>
+        <p class="cta-desc" data-i18n="cta.desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero faucibus.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-white" data-i18n="cta.donate">Donasi Sekarang</a>
+          <a href="#kontak" class="btn-white-outline" data-i18n="cta.volunteer">Jadi Relawan</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="kontak">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <div class="footer-brand">Langkah Berdaya Indonesia</div>
+            <p class="footer-tagline" data-i18n="footer.tagline">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula libero id nunc faucibus vel tincidunt.</p>
+            <div class="footer-social">
+              <a href="#" class="social-link">in</a>
+              <a href="#" class="social-link">ig</a>
+              <a href="#" class="social-link">tw</a>
+              <a href="#" class="social-link">yt</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title" data-i18n="footer.nav">Navigasi</div>
+            <ul class="footer-links">
+              <li><a href="#tentang" data-i18n="nav.tentang">Tentang</a></li>
+              <li><a href="#program" data-i18n="nav.program">Program</a></li>
+              <li><a href="#dampak" data-i18n="nav.dampak">Dampak</a></li>
+              <li><a href="#donasi" data-i18n="nav.donasi">Donasi</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title" data-i18n="footer.prog">Program</div>
+            <ul class="footer-links">
+              <li><a href="#" data-i18n="prog.1.title">Lorem Ipsum Dolor</a></li>
+              <li><a href="#" data-i18n="prog.2.title">Consectetur UMKM</a></li>
+              <li><a href="#" data-i18n="prog.3.title">Vehicula Libero</a></li>
+              <li><a href="#" data-i18n="prog.4.title">Tincidunt Ante</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title" data-i18n="footer.contact">Kontak</div>
+            <ul class="footer-links">
+              <li><a href="mailto:info@langkahberdaya.id">info@langkahberdaya.id</a></li>
+              <li><a href="#">+62 21 1234 5678</a></li>
+              <li><a href="#">Jakarta, Indonesia</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Langkah Berdaya Indonesia.</span>
+          <span data-i18n="footer.made">Dibuat dengan semangat perubahan</span>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /site -->
+
+  <script src="script.js"></script>
+</body>
+</html>
